@@ -1,0 +1,133 @@
+<title>CyberShield Security</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🛡 CyberShield
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Protect Your Business</h1>
+
+<p>
+Professional Cybersecurity Services for Small Businesses,
+Remote Workers and Startups.
+</p>
+
+<button id="signupBtn">
+Join Our Waitlist
+</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+alt="Cyber Security">
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Network Security</h3>
+
+<p>
+Firewall setup, monitoring and protection.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Cloud Security</h3>
+
+<p>
+Microsoft 365 & Google Workspace protection.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Incident Response</h3>
+
+<p>
+Fast response when something goes wrong.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="signup">
+
+<h2>Stay Protected</h2>
+
+<p>
+Sign up to receive launch updates.
+</p>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required
+>
+
+<input
+type="email"
+placeholder="Email Address"
+required
+>
+
+<button type="submit">
+Sign Up
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 CyberShield Security
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
